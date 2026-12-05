@@ -1,10 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.sprites/google-analytics",
-  "title": "Google Analytics 4 by Sprites",
-  "description": "Google Analytics 4 for AI agents: traffic, conversions and attribution in plain English.",
-  "version": "1.0.0",
+  "title": "Google Analytics 4 (Sprites)",
+  "description": "Ask GA4 about sessions, conversions and revenue by channel from your AI client.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/google-analytics",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
   "repository": {
     "url": "https://github.com/sprites-ai/google-analytics-mcp-server",
     "source": "github"
@@ -18,10 +24,15 @@
       ]
     }
   ],
-  "remotes": [
+  "packages": [
     {
-      "type": "streamable-http",
-      "url": "https://mcp.sprites.ai/mcp"
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/google-analytics-mcp-server/releases/download/v1.1.0/google-analytics-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "79604a5bf94c834c0907a903a382880f288d63c0eca3e5b72d53156a91638a9a",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
