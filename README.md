@@ -1,5 +1,7 @@
 # Google Analytics 4 MCP Server
 
+[![sprites-ai/google-analytics-mcp-server MCP server](https://glama.ai/mcp/servers/sprites-ai/google-analytics-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/sprites-ai/google-analytics-mcp-server)
+
 Connect Google Analytics 4 to Claude, ChatGPT, Cursor and any MCP client. Ask what happened to traffic or conversions and get the answer, read beside the ad accounts that drove the traffic.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![MCP: remote](https://img.shields.io/badge/MCP-remote-6E56CF) ![Transport: streamable HTTP](https://img.shields.io/badge/transport-streamable%20HTTP-informational) ![Auth: OAuth](https://img.shields.io/badge/auth-OAuth-success) ![Hosted by Sprites](https://img.shields.io/badge/hosted%20by-Sprites-111111)
@@ -68,6 +70,10 @@ As a client config (Claude Desktop `claude_desktop_config.json`, Cursor `mcp.jso
 
 **Claude Desktop bundle.** Download `google-analytics-mcp-server-1.1.0.mcpb` from the
 [latest release](https://github.com/sprites-ai/google-analytics-mcp-server/releases/latest) and double-click it to install.
+
+## Try it on Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/sprites-ai/google-analytics-mcp-server) shows every tool and its quality score, and lets you call the server from the browser in Glama's MCP Inspector before you install anything.
 
 ## Setup by client
 
